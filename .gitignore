@@ -1,0 +1,11 @@
+# Large files
+movie_data.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# IDE
+.vscode/
